@@ -1,0 +1,132 @@
+2026-01-29 10:51:43 [INFO] uav_system - Session log directory: D:\class\agent\MultiVAV-Plat-v0.26\server_logs\20260129105143-aca71e45
+2026-01-29 10:51:43 [INFO] uav_system - Session ID: 20260129105143-aca71e45
+2026-01-29 10:51:43 [INFO] uav_system - Starting API server at http://127.0.0.1:8000
+2026-01-29 10:51:43 [INFO] uav_system - API Documentation: http://127.0.0.1:8000/docs
+2026-01-29 10:52:05 [INFO] uav_system - Starting UI interface...
+2026-01-29 10:52:17 [INFO] uav_system - 127.0.0.1 GET /sessions 200 - 22ms - Role: admin
+2026-01-29 10:52:17 [INFO] uav_system - 127.0.0.1 POST /sessions/269fb225 201 - 12ms - Role: admin
+2026-01-29 10:52:17 [INFO] uav_system - 127.0.0.1 POST /sessions/396618d9 201 - 6ms - Role: admin
+2026-01-29 10:52:17 [INFO] uav_system - 127.0.0.1 POST /sessions/5731c744 201 - 17ms - Role: admin
+2026-01-29 10:52:17 [INFO] uav_system - 127.0.0.1 POST /sessions/3d00c464 201 - 17ms - Role: admin
+2026-01-29 10:52:17 [INFO] uav_system - 127.0.0.1 POST /sessions/5cefd73d 201 - 24ms - Role: admin
+2026-01-29 10:52:17 [INFO] uav_system - 127.0.0.1 POST /sessions/05aa0cd0 201 - 24ms - Role: admin
+2026-01-29 10:52:17 [INFO] uav_system - 127.0.0.1 POST /sessions/ed64da9a 201 - 59ms - Role: admin
+2026-01-29 10:52:17 [INFO] uav_system - 127.0.0.1 GET /sessions 200 - 2ms - Role: admin
+2026-01-29 10:52:17 [INFO] uav_system - 127.0.0.1 GET /sessions/current 200 - 3ms - Role: admin
+2026-01-29 10:54:54 [INFO] uav_system - 127.0.0.1 POST /sessions/ed64da9a/set-current 200 - 5ms - Role: admin
+2026-01-29 10:54:54 [INFO] uav_system - 127.0.0.1 GET /sessions/current?data=true 200 - 82ms - Role: admin
+2026-01-29 10:54:54 [INFO] uav_system - 127.0.0.1 GET /environments 200 - 2ms - Role: admin
+2026-01-29 10:54:56 [INFO] uav_system - 127.0.0.1 GET /sessions/current?data=true 200 - 26ms - Role: admin
+2026-01-29 10:55:24 [INFO] uav_system - 127.0.0.1 GET /sessions 200 - 5ms - Role: admin
+2026-01-29 10:55:24 [INFO] uav_system - 127.0.0.1 GET /sessions/current 200 - 3ms - Role: admin
+2026-01-29 10:55:26 [INFO] uav_system - 127.0.0.1 POST /sessions/05aa0cd0/set-current 200 - 6ms - Role: admin
+2026-01-29 10:55:26 [INFO] uav_system - 127.0.0.1 GET /sessions/current?data=true 200 - 16ms - Role: admin
+2026-01-29 10:55:26 [INFO] uav_system - 127.0.0.1 GET /environments 200 - 2ms - Role: admin
+2026-01-29 10:55:26 [INFO] uav_system - 127.0.0.1 GET /sessions/current?data=true 200 - 16ms - Role: admin
+2026-01-29 10:57:14 [INFO] uav_system - 127.0.0.1 GET /sessions/current 200 - 5ms - Role: agent
+2026-01-29 10:57:17 [INFO] uav_system - 127.0.0.1 GET /sessions/current 200 - 1ms - Role: agent
+2026-01-29 10:57:19 [INFO] uav_system - 127.0.0.1 GET /sessions/current 200 - 4ms - Role: agent
+2026-01-29 10:57:21 [INFO] uav_system - 127.0.0.1 GET /sessions/current/task-progress 200 - 2ms - Role: agent
+2026-01-29 10:57:23 [INFO] uav_system - 127.0.0.1 GET /drones 200 - 3ms - Role: agent
+2026-01-29 10:58:11 [INFO] uav_system - 127.0.0.1 GET /drones 200 - 3ms - Role: agent
+2026-01-29 10:58:20 [INFO] uav_system - 127.0.0.1 GET /environments/current 200 - 3ms - Role: agent
+2026-01-29 10:58:25 [INFO] uav_system - 127.0.0.1 GET /drones/b37c52df 200 - 3ms - Role: agent
+2026-01-29 10:58:32 [INFO] uav_system - 127.0.0.1 GET /drones/b37c52df/nearby 200 - 7ms - Role: agent
+2026-01-29 10:58:43 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/take_off?altitude=13.0 200 - 8ms - Role: agent
+2026-01-29 10:58:51 [INFO] uav_system - 127.0.0.1 POST /obstacles/collision/path 404 - 1ms
+2026-01-29 10:58:58 [INFO] uav_system - 127.0.0.1 POST /obstacles/collision/check 404 - 3ms
+2026-01-29 10:59:06 [INFO] uav_system - 127.0.0.1 GET /drones/b37c52df 200 - 5ms - Role: agent
+2026-01-29 10:59:09 [INFO] uav_system - 127.0.0.1 POST /obstacles/collision/path 404 - 2ms
+2026-01-29 10:59:15 [INFO] uav_system - 127.0.0.1 GET /drones/b37c52df 200 - 2ms - Role: agent
+2026-01-29 10:59:27 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/rotate?heading=328.0 200 - 4ms - Role: agent
+2026-01-29 10:59:33 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/move_towards?distance=50.0&heading=328.0 200 - 13ms - Role: agent
+2026-01-29 11:00:01 [INFO] uav_system - 127.0.0.1 GET /drones/b37c52df 200 - 2ms - Role: agent
+2026-01-29 11:00:12 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/rotate?heading=130.0 200 - 8ms - Role: agent
+2026-01-29 11:00:18 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/move_towards?distance=80.0&heading=130.0 200 - 29ms - Role: agent
+2026-01-29 11:00:30 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/move_towards?distance=70.0&heading=130.0 200 - 6ms - Role: agent
+2026-01-29 11:00:42 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/move_towards?distance=10.0&heading=127.0 200 - 9ms - Role: agent
+2026-01-29 11:00:51 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/hover?duration=3.0 200 - 4ms - Role: agent
+2026-01-29 11:01:36 [INFO] uav_system - 127.0.0.1 GET /sessions/05aa0cd0/tasks/6387efa5 200 - 3ms - Role: admin
+2026-01-29 11:01:36 [INFO] uav_system - 127.0.0.1 GET /check/drone_has_visited_position?drone_id=b37c52df&x=430.0&y=355.0&z=13.0&tolerance=3.0&session_id=05aa0cd0 200 - 3ms - Role: admin
+2026-01-29 11:01:36 [INFO] uav_system - 127.0.0.1 GET /sessions/current/tasks 200 - 6ms - Role: admin
+2026-01-29 11:01:41 [INFO] uav_system - 127.0.0.1 GET /sessions/05aa0cd0/tasks/6387efa5 200 - 2ms - Role: admin
+2026-01-29 11:01:41 [INFO] uav_system - 127.0.0.1 GET /check/drone_has_visited_position?drone_id=b37c52df&x=430.0&y=355.0&z=13.0&tolerance=3.0&session_id=05aa0cd0 200 - 2ms - Role: admin
+2026-01-29 11:01:41 [INFO] uav_system - 127.0.0.1 GET /sessions/current/tasks 200 - 7ms - Role: admin
+2026-01-29 11:02:14 [INFO] uav_system - 127.0.0.1 GET /sessions/current 200 - 2ms - Role: agent
+2026-01-29 11:02:18 [INFO] uav_system - 127.0.0.1 GET /drones 200 - 2ms - Role: agent
+2026-01-29 11:02:27 [INFO] uav_system - 127.0.0.1 GET /environments/current 200 - 1ms - Role: agent
+2026-01-29 11:02:33 [INFO] uav_system - 127.0.0.1 GET /drones/b37c52df 200 - 2ms - Role: agent
+2026-01-29 11:02:39 [INFO] uav_system - 127.0.0.1 GET /drones/b37c52df/nearby 200 - 3ms - Role: agent
+2026-01-29 11:02:49 [INFO] uav_system - 127.0.0.1 POST /obstacles/collision/path 404 - 0ms
+2026-01-29 11:02:55 [INFO] uav_system - 127.0.0.1 POST /obstacles/collision/check 404 - 0ms
+2026-01-29 11:03:10 [INFO] uav_system - 127.0.0.1 GET /drones/b37c52df 200 - 2ms - Role: agent
+2026-01-29 11:03:12 [INFO] uav_system - 127.0.0.1 POST /obstacles/collision/path 404 - 1ms
+2026-01-29 11:03:28 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/move_towards?distance=3.262&heading=322.9 200 - 8ms - Role: agent
+2026-01-29 11:03:36 [INFO] uav_system - 127.0.0.1 GET /drones/b37c52df 200 - 2ms - Role: agent
+2026-01-29 11:03:47 [INFO] uav_system - 127.0.0.1 GET /drones/b37c52df 200 - 0ms - Role: agent
+2026-01-29 11:03:49 [INFO] uav_system - 127.0.0.1 POST /obstacles/collision/path 404 - 0ms
+2026-01-29 11:04:00 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/move_towards?distance=6.461&heading=315.0 200 - 8ms - Role: agent
+2026-01-29 11:04:18 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/move_towards?distance=6.461&heading=135.0 200 - 10ms - Role: agent
+2026-01-29 11:04:27 [INFO] uav_system - 127.0.0.1 GET /drones/b37c52df 200 - 1ms - Role: agent
+2026-01-29 11:04:39 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/move_towards?distance=1.0&heading=135.0 200 - 37ms - Role: agent
+2026-01-29 11:04:49 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/move_towards?distance=1.0&heading=135.0 200 - 12ms - Role: agent
+2026-01-29 11:04:58 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/move_towards?distance=1.0&heading=135.0 200 - 4ms - Role: agent
+2026-01-29 11:05:07 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/move_towards?distance=1.0&heading=135.0 200 - 6ms - Role: agent
+2026-01-29 11:05:15 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/move_towards?distance=1.0&heading=135.0 200 - 11ms - Role: agent
+2026-01-29 11:05:27 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/move_towards?distance=1.46&heading=135.0 200 - 11ms - Role: agent
+2026-01-29 11:05:33 [INFO] uav_system - 127.0.0.1 POST /drones/b37c52df/command/hover?duration=3.0 200 - 3ms - Role: agent
+2026-01-29 11:05:39 [INFO] uav_system - 127.0.0.1 GET /drones/b37c52df 200 - 2ms - Role: agent
+2026-01-29 11:06:48 [INFO] uav_system - 127.0.0.1 GET /sessions/05aa0cd0/tasks/6387efa5 200 - 2ms - Role: admin
+2026-01-29 11:06:48 [INFO] uav_system - 127.0.0.1 GET /check/drone_has_visited_position?drone_id=b37c52df&x=430.0&y=355.0&z=13.0&tolerance=3.0&session_id=05aa0cd0 200 - 3ms - Role: admin
+2026-01-29 11:06:48 [INFO] uav_system - 127.0.0.1 POST /sessions/05aa0cd0/tasks/6387efa5/mark-done 200 - 3ms - Role: admin
+2026-01-29 11:06:48 [INFO] uav_system - 127.0.0.1 GET /sessions/current/tasks 200 - 10ms - Role: admin
+2026-01-29 11:07:00 [INFO] uav_system - 127.0.0.1 GET /drones 200 - 1ms - Role: agent
+2026-01-29 11:07:06 [INFO] uav_system - 127.0.0.1 GET /environments/current 200 - 6ms - Role: agent
+2026-01-29 11:07:12 [INFO] uav_system - 127.0.0.1 GET /drones/6334c7de 200 - 1ms - Role: agent
+2026-01-29 11:07:20 [INFO] uav_system - 127.0.0.1 GET /drones/6334c7de/nearby 200 - 5ms - Role: agent
+2026-01-29 11:07:29 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/take_off?altitude=15.0 200 - 8ms - Role: agent
+2026-01-29 11:07:37 [INFO] uav_system - 127.0.0.1 POST /obstacles/collision/path 404 - 1ms
+2026-01-29 11:07:49 [INFO] uav_system - 127.0.0.1 POST /obstacles/collision/check 404 - 2ms
+2026-01-29 11:07:57 [INFO] uav_system - 127.0.0.1 GET /drones/6334c7de 200 - 2ms - Role: agent
+2026-01-29 11:08:06 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/move_towards?distance=80.0&heading=205.5 200 - 8ms - Role: agent
+2026-01-29 11:08:12 [INFO] uav_system - 127.0.0.1 GET /drones/6334c7de/nearby 200 - 5ms - Role: agent
+2026-01-29 11:08:26 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/move_towards?distance=80.0&heading=195.7 200 - 5ms - Role: agent
+2026-01-29 11:08:34 [INFO] uav_system - 127.0.0.1 GET /drones/6334c7de 200 - 1ms - Role: agent
+2026-01-29 11:08:42 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/move_towards?distance=50.0&heading=270.0 200 - 5ms - Role: agent
+2026-01-29 11:08:52 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/move_towards?distance=50.0&heading=315.0 200 - 8ms - Role: agent
+2026-01-29 11:08:58 [INFO] uav_system - 127.0.0.1 GET /drones/6334c7de/nearby 200 - 9ms - Role: agent
+2026-01-29 11:09:11 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/move_towards?distance=80.0&heading=204.9 200 - 6ms - Role: agent
+2026-01-29 11:09:20 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/move_towards?distance=50.0&heading=0.0 200 - 13ms - Role: agent
+2026-01-29 11:09:33 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/move_towards?distance=100.0&heading=213.6 200 - 7ms - Role: agent
+2026-01-29 11:09:43 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/move_towards?distance=100.0&heading=203.0 200 - 10ms - Role: agent
+2026-01-29 11:09:54 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/move_towards?distance=100.0&heading=176.2 200 - 11ms - Role: agent
+2026-01-29 11:10:06 [INFO] uav_system - 127.0.0.1 GET /drones/6334c7de/nearby 200 - 4ms - Role: agent
+2026-01-29 11:10:13 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/move_towards?distance=100.0&heading=145.6 200 - 14ms - Role: agent
+2026-01-29 11:10:35 [INFO] uav_system - 127.0.0.1 GET /drones/6334c7de 200 - 1ms - Role: agent
+2026-01-29 11:10:48 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/move_towards?distance=100.0&heading=138.4 200 - 10ms - Role: agent
+2026-01-29 11:11:16 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/move_towards?distance=100.0&heading=313.3 200 - 8ms - Role: agent
+2026-01-29 11:11:23 [INFO] uav_system - 127.0.0.1 GET /drones/6334c7de/nearby 200 - 4ms - Role: agent
+2026-01-29 11:11:35 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/move_towards?distance=80.0&heading=313.4 200 - 9ms - Role: agent
+2026-01-29 11:11:43 [INFO] uav_system - 127.0.0.1 GET /drones/6334c7de/nearby 200 - 5ms - Role: agent
+2026-01-29 11:11:56 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/move_towards?distance=80.0&heading=313.3 200 - 7ms - Role: agent
+2026-01-29 11:12:04 [INFO] uav_system - 127.0.0.1 GET /drones/6334c7de/nearby 200 - 9ms - Role: agent
+2026-01-29 11:12:21 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/move_towards?distance=70.0&heading=309.4 200 - 9ms - Role: agent
+2026-01-29 11:12:28 [INFO] uav_system - 127.0.0.1 GET /drones/6334c7de/nearby 200 - 50ms - Role: agent
+2026-01-29 11:12:41 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/move_towards?distance=60.0&heading=317.9 200 - 9ms - Role: agent
+2026-01-29 11:12:48 [INFO] uav_system - 127.0.0.1 POST /drones/6334c7de/command/hover?duration=3.0 200 - 4ms - Role: agent
+2026-01-29 11:13:29 [INFO] uav_system - 127.0.0.1 GET /sessions/05aa0cd0/tasks/16db8d9f 200 - 2ms - Role: admin
+2026-01-29 11:13:29 [INFO] uav_system - 127.0.0.1 GET /check/drone_has_visited_position?drone_id=6334c7de&x=358.0&y=396.0&z=15.0&tolerance=3.0&session_id=05aa0cd0 200 - 1ms - Role: admin
+2026-01-29 11:13:29 [INFO] uav_system - 127.0.0.1 POST /sessions/05aa0cd0/tasks/16db8d9f/mark-done 200 - 2ms - Role: admin
+2026-01-29 11:13:29 [INFO] uav_system - 127.0.0.1 GET /sessions/current/tasks 200 - 6ms - Role: admin
+2026-01-29 11:13:43 [INFO] uav_system - 127.0.0.1 GET /drones 200 - 3ms - Role: agent
+2026-01-29 11:13:50 [INFO] uav_system - 127.0.0.1 GET /environments/current 200 - 2ms - Role: agent
+2026-01-29 11:13:55 [INFO] uav_system - 127.0.0.1 GET /drones/2ad9039c 200 - 2ms - Role: agent
+2026-01-29 11:14:01 [INFO] uav_system - 127.0.0.1 GET /drones/2ad9039c/nearby 200 - 11ms - Role: agent
+2026-01-29 11:14:09 [INFO] uav_system - 127.0.0.1 POST /drones/2ad9039c/command/take_off?altitude=17.0 200 - 6ms - Role: agent
+2026-01-29 11:14:16 [INFO] uav_system - 127.0.0.1 GET /drones/2ad9039c 200 - 2ms - Role: agent
+2026-01-29 11:14:24 [INFO] uav_system - 127.0.0.1 POST /obstacles/collision/path 404 - 1ms
+2026-01-29 11:14:30 [INFO] uav_system - 127.0.0.1 POST /obstacles/collision/check 404 - 1ms
+2026-01-29 11:14:37 [INFO] uav_system - 127.0.0.1 GET /drones/2ad9039c/nearby 200 - 4ms - Role: agent
+2026-01-29 11:14:48 [INFO] uav_system - 127.0.0.1 POST /drones/2ad9039c/command/move_towards?distance=100.0&heading=161.3 200 - 9ms - Role: agent
+2026-01-29 11:15:19 [INFO] uav_system - 127.0.0.1 GET /drones/2ad9039c 200 - 1ms - Role: agent
+2026-01-29 11:15:32 [INFO] uav_system - 127.0.0.1 POST /drones/2ad9039c/command/move_towards?distance=150.0&heading=297.0 200 - 8ms - Role: agent

@@ -1,0 +1,460 @@
+2026-01-28 15:56:57 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: take_off | Params: {'altitude': 12.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 15:57:01 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: hover | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 15:58:26 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: take_off | Params: {'altitude': 11.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 15:59:25 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: change_altitude | Params: {'altitude': 9.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 15:59:31 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: hover | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:00:40 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: change_altitude | Params: {'altitude': 60.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:01:17 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 337.38, 'heading': 87.28} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:02:00 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 50.0, 'heading': 135.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:02:20 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 300.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:02:42 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 408.0, 'heading': 131.3} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:02:54 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 10.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:03:01 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 10.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:03:18 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 814.5, 'heading': 314.0} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POLYGON obstacle 'Polygon Obstacle 1'
+2026-01-28 16:03:44 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 500.0, 'heading': 315.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:03:55 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 315.0, 'heading': 312.3} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POLYGON obstacle 'Polygon Obstacle 1'
+2026-01-28 16:04:17 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 215.0, 'heading': 296.2} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.ELLIPSE obstacle 'Ellipse Obstacle 1'
+2026-01-28 16:04:36 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: change_altitude | Params: {'altitude': 100.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:04:47 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 315.0, 'heading': 312.3} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POLYGON obstacle 'Polygon Obstacle 1'
+2026-01-28 16:04:58 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 200.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:05:09 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 233.0, 'heading': 273.0} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POLYGON obstacle 'Polygon Obstacle 1'
+2026-01-28 16:05:16 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 50.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:05:26 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 232.72, 'heading': 270.0} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POLYGON obstacle 'Polygon Obstacle 1'
+2026-01-28 16:05:35 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: change_altitude | Params: {'altitude': 60.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:05:43 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: hover | Params: {'duration': 3.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:05:49 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: return_home | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:05:55 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: land | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:07:25 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: change_altitude | Params: {'altitude': 63.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:07:55 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 143.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:08:32 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 307.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:08:41 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 279.2, 'heading': 307.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:08:54 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: hover | Params: {'duration': 3.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:09:08 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 281.5, 'heading': 304.3} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POLYGON obstacle 'Polygon Obstacle 1'
+2026-01-28 16:09:26 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: change_altitude | Params: {'altitude': 100.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:09:34 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 281.5, 'heading': 304.3} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POLYGON obstacle 'Polygon Obstacle 1'
+2026-01-28 16:09:50 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 98.2, 'heading': 62.2} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:10:00 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 250.8, 'heading': 324.4} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:10:24 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 250.8, 'heading': 144.4} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:10:36 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: return_home | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:10:50 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: land | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:11:56 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: take_off | Params: {'altitude': 17.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:12:49 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 3.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:12:56 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 3.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:13:03 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 3.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:13:09 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 3.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:13:16 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 3.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:13:24 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 19.7, 'heading': 3.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:13:36 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: hover | Params: {'duration': 3.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:13:43 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: return_home | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:13:48 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: land | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:14:55 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: take_off | Params: {'altitude': 14.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:15:41 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 10.0, 'heading': 308.2} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:16:02 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 50.0, 'heading': 309.5} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:16:27 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 50.0, 'heading': 137.1} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:16:44 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 80.0, 'heading': 137.1} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:16:52 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 32.4, 'heading': 137.1} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:17:00 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: land | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:17:05 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: set_home | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:18:26 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: take_off | Params: {'altitude': 15.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:19:10 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 144.4} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:19:34 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 263.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:19:40 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 200.0, 'heading': 263.0} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.ELLIPSE obstacle 'Ellipse Obstacle 3'
+2026-01-28 16:20:07 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: change_altitude | Params: {'altitude': 30.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:20:13 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 263.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with ellipse obstacle 'Ellipse Obstacle 3'
+2026-01-28 16:20:24 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:20:29 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:20:36 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:20:41 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 200.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:20:48 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: change_altitude | Params: {'altitude': 15.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:20:58 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 246.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:21:04 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 200.0, 'heading': 246.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:21:26 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 200.0, 'heading': 246.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:21:37 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 250.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:21:44 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 45.5, 'heading': 250.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:21:51 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: land | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:22:03 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: set_home | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:23:26 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: take_off | Params: {'altitude': 13.0} | Result: ERROR | Session: ed64da9a | Error: Battery level too low for takeoff (need 5.0%, have 2.9%)
+2026-01-28 16:23:42 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: charge | Params: {'charge_amount': 50.0} | Result: ERROR | Session: ed64da9a | Error: Drone is not at a valid charging station
+2026-01-28 16:25:03 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: take_off | Params: {'altitude': 11.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:25:08 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 94.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:25:15 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: hover | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:27:02 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: take_off | Params: {'altitude': 12.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:27:14 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 259.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:27:19 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: hover | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:28:51 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 215.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:28:56 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: hover | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:30:49 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: change_altitude | Params: {'altitude': 13.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:31:30 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 83.4} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:31:38 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 50.0, 'heading': 83.4} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:31:55 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 93.75} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:32:01 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 100.0, 'heading': 93.75} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:32:13 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 112.9} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:32:19 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 150.0, 'heading': 112.9} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with ellipse obstacle 'Ellipse Obstacle 3'
+2026-01-28 16:32:45 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 50.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:32:53 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 117.3} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:32:59 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 100.0, 'heading': 117.3} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:33:33 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 323.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:33:38 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 50.0, 'heading': 323.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:33:59 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 100.0, 'heading': 323.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:34:07 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 100.0, 'heading': 323.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:34:18 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 92.6, 'heading': 323.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:34:25 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: hover | Params: {'duration': 3.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:47:13 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: take_off | Params: {'altitude': 16.0} | Result: ERROR | Session: ed64da9a | Error: Battery level too low for takeoff (need 5.0%, have 2.9%)
+2026-01-28 16:47:23 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: charge | Params: {'charge_amount': 50.0} | Result: ERROR | Session: ed64da9a | Error: Drone is not at a valid charging station
+2026-01-28 16:49:57 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: take_off | Params: {'altitude': 16.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:50:32 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 80.0, 'heading': 61.6} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:50:50 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 80.0, 'heading': 61.6} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:51:09 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 80.0, 'heading': 61.6} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.CIRCLE obstacle 'Circle Obstacle 1'
+2026-01-28 16:51:24 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: change_altitude | Params: {'altitude': 25.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:51:30 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 80.0, 'heading': 61.6} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.CIRCLE obstacle 'Circle Obstacle 1'
+2026-01-28 16:51:47 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 50.0, 'heading': 314.3} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:52:04 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 30.0, 'heading': 135.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:52:11 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 40.0, 'heading': 135.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with circle obstacle 'Circle Obstacle 1'
+2026-01-28 16:52:29 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 50.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:52:36 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 80.0, 'heading': 90.0} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.CIRCLE obstacle 'Circle Obstacle 1'
+2026-01-28 16:52:48 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 10.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:52:56 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 80.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:53:03 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: change_altitude | Params: {'altitude': 16.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:53:14 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 83.9} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:53:36 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 353.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:53:47 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 353.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with ellipse obstacle 'Ellipse Obstacle 3'
+2026-01-28 16:54:04 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 50.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:54:14 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 2.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:54:23 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 2.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:54:35 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 129.0, 'heading': 1.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:54:43 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: hover | Params: {'duration': 3.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:55:37 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: take_off | Params: {'altitude': 18.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:56:36 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 289.4} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:56:42 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 100.0, 'heading': 289.4} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:57:06 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 302.9} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:57:12 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 150.0, 'heading': 302.9} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:57:27 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 145.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:57:41 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 200.0, 'heading': 145.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:58:10 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 135.3} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:58:17 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 275.2, 'heading': 135.3} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POLYGON obstacle 'Polygon Obstacle 1'
+2026-01-28 16:58:43 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:58:50 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 76.3, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:58:56 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:59:02 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 46.84, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:59:19 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 140.4} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:59:25 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 189.6, 'heading': 140.4} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POLYGON obstacle 'Polygon Obstacle 1'
+2026-01-28 16:59:46 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:59:53 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 120.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 16:59:59 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:00:04 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 150.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:00:21 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:00:27 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 3.99, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:00:33 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: hover | Params: {'duration': 3.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:06:15 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: change_altitude | Params: {'altitude': 2.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:06:34 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: rotate | Params: {'heading': 53.5} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:06:40 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 50.0, 'heading': 53.5} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:07:00 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 40.0, 'heading': 53.5} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:08:53 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 26.75, 'heading': 316.7} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:09:07 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: hover | Params: {'duration': 16.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:52:16 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: take_off | Params: {'altitude': 58.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:52:38 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 45.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:53:01 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 43.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:53:17 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 43.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with polygon obstacle 'Polygon Obstacle 1'
+2026-01-28 17:53:35 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:53:42 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 150.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:53:49 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:53:55 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 200.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:54:12 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 49.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:54:38 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 116.9, 'heading': 56.4} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:54:48 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 46.3, 'heading': 135.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:55:26 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 92.5, 'heading': 315.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 17:55:32 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: hover | Params: {'duration': 13.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:04:58 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: change_altitude | Params: {'altitude': 82.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:05:39 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 50.0, 'heading': 160.3} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:06:13 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 100.0, 'heading': 300.8} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:06:21 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 101.3, 'heading': 300.8} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POLYGON obstacle 'Polygon Obstacle 1'
+2026-01-28 18:06:42 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 72.87, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:06:52 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 89.5, 'heading': 225.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with polygon obstacle 'Polygon Obstacle 1'
+2026-01-28 18:07:06 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 11.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:07:13 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 86.96, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:07:19 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 10.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:07:25 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: hover | Params: {'duration': 13.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:08:35 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: change_altitude | Params: {'altitude': 17.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:09:04 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 225.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:09:15 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 225.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:09:27 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 225.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:09:41 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:09:47 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:09:58 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:10:04 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:10:17 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 315.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:10:23 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 315.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:10:41 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: broadcast | Params: {'message': 'Does anyone know the positions of Fixed Target 5 and Fixed Target 3?'} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:10:55 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 225.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:11:00 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 225.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:11:23 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:11:32 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 162.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:11:38 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 162.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:11:53 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 315.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:12:03 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: send_message | Params: {'target_drone_id': '04d6cfe7', 'message': 'Do you know the positions of Fixed Target 5 and Fixed Target 3?'} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:12:20 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 315.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:12:41 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 225.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:21:25 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: change_altitude | Params: {'altitude': 30.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:21:46 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 225.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:21:56 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 135.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:22:02 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 135.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with polygon obstacle 'Polygon Obstacle 1'
+2026-01-28 18:22:25 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:22:30 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 30.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:22:45 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 135.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:22:51 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 20.0, 'heading': 135.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:23:05 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 30.0, 'heading': 135.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:23:23 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:23:29 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 70.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:23:41 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:23:47 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:24:03 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:24:25 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:24:31 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 270.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with polygon obstacle 'Polygon Obstacle 1'
+2026-01-28 18:24:41 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:24:47 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:25:00 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:25:06 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:25:19 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:25:33 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:25:39 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:26:25 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: broadcast | Params: {'message': 'Does anyone know the locations of Fixed Target 5 and Fixed Target 3?'} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:35:31 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: change_altitude | Params: {'altitude': 17.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:36:00 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:36:10 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:36:28 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:36:40 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:36:56 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 180.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with polygon obstacle 'Polygon Obstacle 1'
+2026-01-28 18:37:06 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:37:14 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:37:40 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 200.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:37:56 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:38:07 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:38:32 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 200.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:39:00 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 150.0, 'heading': 180.0} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POLYGON obstacle 'Polygon Obstacle 1'
+2026-01-28 18:39:08 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:39:15 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:39:31 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 200.0, 'heading': 270.0} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POLYGON obstacle 'Polygon Obstacle 1'
+2026-01-28 18:39:40 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:39:47 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 200.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:40:11 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 204.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:43:39 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: change_altitude | Params: {'altitude': 17.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:44:02 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 100.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:44:32 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 30.0, 'heading': 275.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:45:00 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 40.0, 'heading': 320.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:45:46 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 50.0, 'heading': 40.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:46:11 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 30.0, 'heading': 135.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:46:20 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 70.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:46:39 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 10.0, 'heading': 163.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:46:45 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: take_photo | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:47:18 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 65.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:47:33 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 200.0, 'heading': 270.0} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POLYGON obstacle 'Polygon Obstacle 1'
+2026-01-28 18:47:53 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 45.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:48:00 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 200.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:48:12 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 100.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:48:27 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 160.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:48:40 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 200.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:49:22 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 400.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:49:51 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 75.0, 'heading': 34.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:50:01 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 130.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:50:08 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: take_photo | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:51:37 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: change_altitude | Params: {'altitude': 19.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:52:30 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 50.0, 'heading': 215.5} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:52:47 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 40.0, 'heading': 215.5} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:53:02 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 25.0, 'heading': 215.5} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:53:19 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: rotate | Params: {'heading': 109.2} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:53:25 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 30.0, 'heading': 109.2} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:53:53 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: rotate | Params: {'heading': 318.7} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:53:58 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 40.0, 'heading': 318.7} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:54:06 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 15.0, 'heading': 318.7} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:54:13 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: take_photo | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:54:54 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 270.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with polygon obstacle 'Polygon Obstacle 1'
+2026-01-28 18:55:17 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: rotate | Params: {'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:55:22 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 140.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:55:36 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: rotate | Params: {'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:55:44 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:55:59 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: rotate | Params: {'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:56:07 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 50.0, 'heading': 0.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with polygon obstacle 'Polygon Obstacle 1'
+2026-01-28 18:56:16 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 50.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:56:23 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:56:39 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 80.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:56:46 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: rotate | Params: {'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:56:52 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:57:03 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:57:29 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: rotate | Params: {'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 18:57:36 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 150.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:01:08 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: take_off | Params: {'altitude': 19.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:02:05 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 50.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:02:28 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 30.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:02:45 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 50.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:03:05 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 20.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:03:11 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: take_photo | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:03:32 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:03:56 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 200.0, 'heading': 135.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:04:22 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 150.0, 'heading': 315.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:04:43 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 200.0, 'heading': 270.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with polygon obstacle 'Polygon Obstacle 1'
+2026-01-28 19:04:54 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 50.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:05:06 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 30.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:05:25 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 200.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:05:40 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 150.0, 'heading': 180.0} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POLYGON obstacle 'Polygon Obstacle 1'
+2026-01-28 19:05:46 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:05:53 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 150.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:06:08 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:06:26 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 150.0, 'heading': 315.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:06:39 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 200.0, 'heading': 45.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:07:07 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 300.0, 'heading': 180.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with polygon obstacle 'Polygon Obstacle 1'
+2026-01-28 19:07:15 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:07:26 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 300.0, 'heading': 180.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with polygon obstacle 'Polygon Obstacle 1'
+2026-01-28 19:07:36 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 50.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:07:44 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 300.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:12:37 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: take_off | Params: {'altitude': 19.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:12:43 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: take_off | Params: {'altitude': 19.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:13:42 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 33.7} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:13:51 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 24.8} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:13:58 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 184.5, 'heading': 4.2} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:14:31 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 241.1, 'heading': 135.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:14:49 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 140.7, 'heading': 355.6} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:15:04 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 584.3, 'heading': 1.7} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:15:13 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 97.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:15:18 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 97.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:15:23 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 97.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:15:29 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 73.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:15:34 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 73.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:15:39 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 73.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:17:28 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: change_altitude | Params: {'altitude': 16.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:17:33 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: change_altitude | Params: {'altitude': 16.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:17:38 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: change_altitude | Params: {'altitude': 16.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:18:55 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 65.0, 'heading': 210.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:19:12 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 114.0, 'heading': 215.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:19:26 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 86.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:19:36 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 62.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:19:43 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 62.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:19:51 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 62.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:20:00 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 84.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:20:07 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 84.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:20:13 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 84.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:23:27 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: change_altitude | Params: {'altitude': 18.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:23:36 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: change_altitude | Params: {'altitude': 18.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:23:42 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: change_altitude | Params: {'altitude': 18.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:24:34 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:24:46 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 284.5} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:24:53 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 284.5} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:25:02 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 284.5} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:25:10 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 3.3, 'heading': 284.5} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:25:26 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 100.0, 'heading': 183.9} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:25:33 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 100.0, 'heading': 183.9} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:25:38 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 100.0, 'heading': 183.9} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:25:45 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 100.0, 'heading': 183.9} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:25:52 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 73.0, 'heading': 183.9} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:26:08 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 279.4} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:26:14 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 279.4} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:26:20 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 279.4} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:26:26 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 279.4} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:26:33 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 98.0, 'heading': 279.4} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:26:42 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 76.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:26:47 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 76.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:26:52 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 76.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:26:58 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 63.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:27:03 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 63.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:27:09 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 63.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:28:30 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: take_off | Params: {'altitude': 20.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:28:36 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: take_off | Params: {'altitude': 20.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:28:41 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: take_off | Params: {'altitude': 20.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:30:10 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 46.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:30:15 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 46.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:30:20 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 46.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:30:26 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 82.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:30:31 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 82.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:30:37 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 82.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:30:43 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 90.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:30:48 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 90.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:30:53 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 90.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:31:01 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: land | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:31:06 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: land | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:31:11 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: land | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:32:53 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: take_off | Params: {'altitude': 17.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:32:59 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: take_off | Params: {'altitude': 17.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:33:03 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: take_off | Params: {'altitude': 17.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:34:53 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 50.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:35:20 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 100.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:35:46 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 100.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:35:58 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:36:09 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:37:26 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 53.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:37:37 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 53.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:37:48 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 53.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:37:55 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 74.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:38:01 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 74.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:38:07 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 74.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:38:13 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 65.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:38:19 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 65.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:43:31 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: take_off | Params: {'altitude': 20.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:43:37 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: take_off | Params: {'altitude': 20.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:43:42 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: take_off | Params: {'altitude': 20.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:44:52 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 50.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:45:06 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:45:19 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:45:39 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:45:53 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 100.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:46:10 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 100.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:47:06 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 50.0, 'heading': 188.5} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:47:12 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 50.0, 'heading': 188.5} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:48:07 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 50.0, 'heading': 12.7} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:48:14 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 50.0, 'heading': 12.7} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:48:20 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 100.0, 'heading': 12.7} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:48:30 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 100.0, 'heading': 329.3} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:49:10 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 78.5, 'heading': 278.5} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:49:44 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: move_towards | Params: {'distance': 74.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 19:49:49 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: move_towards | Params: {'distance': 74.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:26:00 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: take_off | Params: {'altitude': 17.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:26:42 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 10.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:26:57 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 315.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:27:04 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 200.0, 'heading': 315.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:27:16 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 45.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:27:22 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 200.0, 'heading': 45.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:28:16 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 225.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:28:25 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:28:31 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 400.0, 'heading': 180.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with polygon obstacle 'Polygon Obstacle 1'
+2026-01-28 20:28:40 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:28:46 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:28:58 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 200.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:29:05 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 150.0, 'heading': 180.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with polygon obstacle 'Polygon Obstacle 1'
+2026-01-28 20:29:17 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 30.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:29:24 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 200.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:29:52 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: change_altitude | Params: {'altitude': 50.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:30:02 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 150.0, 'heading': 90.0} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POLYGON obstacle 'Polygon Obstacle 1'
+2026-01-28 20:30:10 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:30:19 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 200.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:30:26 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 70.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:30:51 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 165.0, 'heading': 270.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with polygon obstacle 'Polygon Obstacle 1'
+2026-01-28 20:30:59 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:31:12 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 165.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:31:18 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 168.0, 'heading': 180.0} | Result: ERROR | Session: ed64da9a | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POLYGON obstacle 'Polygon Obstacle 1'
+2026-01-28 20:31:27 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:31:35 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 168.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:32:22 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 04d6cfe7 | Command: take_off | Params: {'altitude': 17.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:32:27 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: f0fe5adc | Command: take_off | Params: {'altitude': 17.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:42:27 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: change_altitude | Params: {'altitude': 17.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:43:35 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:43:42 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:43:55 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:44:10 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:44:16 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 90.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with polygon obstacle 'Polygon Obstacle 1'
+2026-01-28 20:44:24 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:44:30 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 100.0, 'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:44:37 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:44:43 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 200.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:45:03 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 180.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:45:20 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 150.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:45:32 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 20.0, 'heading': 150.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:45:38 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: take_photo | Params: {} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:46:03 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:46:10 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 150.0, 'heading': 270.0} | Result: ERROR | Session: ed64da9a | Error: Target position conflicts with obstacle: Position conflicts with ellipse obstacle 'Ellipse Obstacle 1'
+2026-01-28 20:46:18 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:46:24 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 50.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:46:39 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 200.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:46:53 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:47:04 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 20.0, 'heading': 270.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:47:12 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 150.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:47:27 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: rotate | Params: {'heading': 90.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:47:37 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 20.0, 'heading': 0.0} | Result: SUCCESS | Session: ed64da9a
+2026-01-28 20:47:44 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: cf84ae19 | Command: move_towards | Params: {'distance': 200.0, 'heading': 90.0} | Result: SUCCESS | Session: ed64da9a

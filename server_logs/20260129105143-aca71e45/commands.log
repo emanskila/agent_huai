@@ -1,0 +1,39 @@
+2026-01-29 10:58:43 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: take_off | Params: {'altitude': 13.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 10:59:27 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: rotate | Params: {'heading': 328.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 10:59:33 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: move_towards | Params: {'distance': 50.0, 'heading': 328.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:00:12 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: rotate | Params: {'heading': 130.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:00:18 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: move_towards | Params: {'distance': 80.0, 'heading': 130.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:00:30 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: move_towards | Params: {'distance': 70.0, 'heading': 130.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:00:42 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: move_towards | Params: {'distance': 10.0, 'heading': 127.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:00:51 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: hover | Params: {'duration': 3.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:03:27 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: move_towards | Params: {'distance': 3.262, 'heading': 322.9} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:04:00 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: move_towards | Params: {'distance': 6.461, 'heading': 315.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:04:18 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: move_towards | Params: {'distance': 6.461, 'heading': 135.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:04:39 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: move_towards | Params: {'distance': 1.0, 'heading': 135.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:04:49 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: move_towards | Params: {'distance': 1.0, 'heading': 135.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:04:58 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: move_towards | Params: {'distance': 1.0, 'heading': 135.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:05:07 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: move_towards | Params: {'distance': 1.0, 'heading': 135.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:05:15 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: move_towards | Params: {'distance': 1.0, 'heading': 135.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:05:27 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: move_towards | Params: {'distance': 1.46, 'heading': 135.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:05:33 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: b37c52df | Command: hover | Params: {'duration': 3.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:07:29 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: take_off | Params: {'altitude': 15.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:08:06 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: move_towards | Params: {'distance': 80.0, 'heading': 205.5} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:08:26 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: move_towards | Params: {'distance': 80.0, 'heading': 195.7} | Result: ERROR | Session: 05aa0cd0 | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POINT obstacle 'Point Obstacle 1'
+2026-01-29 11:08:42 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: move_towards | Params: {'distance': 50.0, 'heading': 270.0} | Result: ERROR | Session: 05aa0cd0 | Error: Target position conflicts with obstacle: Position conflicts with point obstacle 'Point Obstacle 1'
+2026-01-29 11:08:52 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: move_towards | Params: {'distance': 50.0, 'heading': 315.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:09:11 [ERROR] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: move_towards | Params: {'distance': 80.0, 'heading': 204.9} | Result: ERROR | Session: 05aa0cd0 | Error: Path to waypoint 1 blocked: Flight path intersects with ObstacleType.POINT obstacle 'Point Obstacle 1'
+2026-01-29 11:09:20 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: move_towards | Params: {'distance': 50.0, 'heading': 0.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:09:33 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: move_towards | Params: {'distance': 100.0, 'heading': 213.6} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:09:43 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: move_towards | Params: {'distance': 100.0, 'heading': 203.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:09:54 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: move_towards | Params: {'distance': 100.0, 'heading': 176.2} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:10:13 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: move_towards | Params: {'distance': 100.0, 'heading': 145.6} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:10:48 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: move_towards | Params: {'distance': 100.0, 'heading': 138.4} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:11:16 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: move_towards | Params: {'distance': 100.0, 'heading': 313.3} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:11:35 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: move_towards | Params: {'distance': 80.0, 'heading': 313.4} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:11:56 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: move_towards | Params: {'distance': 80.0, 'heading': 313.3} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:12:21 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: move_towards | Params: {'distance': 70.0, 'heading': 309.4} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:12:41 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: move_towards | Params: {'distance': 60.0, 'heading': 317.9} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:12:48 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 6334c7de | Command: hover | Params: {'duration': 3.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:14:09 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 2ad9039c | Command: take_off | Params: {'altitude': 17.0} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:14:48 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 2ad9039c | Command: move_towards | Params: {'distance': 100.0, 'heading': 161.3} | Result: SUCCESS | Session: 05aa0cd0
+2026-01-29 11:15:32 [INFO] uav_system.commands - COMMAND EXECUTED - Drone: 2ad9039c | Command: move_towards | Params: {'distance': 150.0, 'heading': 297.0} | Result: SUCCESS | Session: 05aa0cd0

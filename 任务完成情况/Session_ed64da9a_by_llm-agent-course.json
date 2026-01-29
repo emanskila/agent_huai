@@ -1,0 +1,3327 @@
+{
+  "id": "a068aee56f925fa4111ed5a0d09f8c5c",
+  "session_id": "ed64da9a",
+  "username": "llm-agent-course",
+  "export_timestamp": "2026-01-28T20:01:55.045008",
+  "statistics": {
+    "total_tasks": 27,
+    "passed_tasks_count": 22,
+    "failed_tasks_count": 5,
+    "total_failed_tasks_count": 1,
+    "task_pass_rate": 0.8148,
+    "average_task_check_pass_rate": 0.9259,
+    "total_failed_rate": 0.037
+  },
+  "results": [
+    {
+      "task_id": "45025fba",
+      "task_name": "Basic Takeoff 1",
+      "status": "passed",
+      "timestamp": "2026-01-28T15:57:53.605120",
+      "statistics": {
+        "total_checks_apis": 2,
+        "passed_checks_apis": 2,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 2
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_altitude",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "expected_altitude": 12.0,
+            "tolerance": 2.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 12.0,
+            "drone_id": "cf84ae19",
+            "expected_altitude": 12.0,
+            "difference": 0.0,
+            "tolerance": 2.0
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_on_ground",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "tolerance": 1.5
+          },
+          "expect": false,
+          "actual": false,
+          "result": true,
+          "response": {
+            "result": false,
+            "value": 12.0,
+            "drone_id": "cf84ae19",
+            "status": "hovering",
+            "tolerance": 1.5
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "886766c2",
+      "task_name": "Basic Takeoff 2",
+      "status": "passed",
+      "timestamp": "2026-01-28T15:58:46.264529",
+      "statistics": {
+        "total_checks_apis": 2,
+        "passed_checks_apis": 2,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 2
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_altitude",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "expected_altitude": 11.0,
+            "tolerance": 2.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 11.0,
+            "drone_id": "f0fe5adc",
+            "expected_altitude": 11.0,
+            "difference": 0.0,
+            "tolerance": 2.0
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_on_ground",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "tolerance": 1.5
+          },
+          "expect": false,
+          "actual": false,
+          "result": true,
+          "response": {
+            "result": false,
+            "value": 11.0,
+            "drone_id": "f0fe5adc",
+            "status": "hovering",
+            "tolerance": 1.5
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "cdd15a31",
+      "task_name": "Basic Takeoff 3",
+      "status": "passed",
+      "timestamp": "2026-01-28T15:59:48.121814",
+      "statistics": {
+        "total_checks_apis": 2,
+        "passed_checks_apis": 2,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 2
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_altitude",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "expected_altitude": 9.0,
+            "tolerance": 2.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 9.0,
+            "drone_id": "f0fe5adc",
+            "expected_altitude": 9.0,
+            "difference": 0.0,
+            "tolerance": 2.0
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_on_ground",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "tolerance": 1.5
+          },
+          "expect": false,
+          "actual": false,
+          "result": true,
+          "response": {
+            "result": false,
+            "value": 9.0,
+            "drone_id": "f0fe5adc",
+            "status": "hovering",
+            "tolerance": 1.5
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "6e775786",
+      "task_name": "Complete Flight Cycle Verification 1",
+      "status": "passed",
+      "timestamp": "2026-01-28T16:06:19.834048",
+      "statistics": {
+        "total_checks_apis": 3,
+        "passed_checks_apis": 3,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 3
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_taken_off",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "min_altitude": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "f0fe5adc",
+            "takeoff_count": 1,
+            "last_takeoff_time": 1769587106.6835232,
+            "max_altitude_reached": 11.0,
+            "min_altitude_threshold": 5.0
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_landed",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "max_altitude": 1.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "f0fe5adc",
+            "min_count": 1,
+            "last_landing_time": 1769587555.1382322,
+            "last_landing_position": {
+              "x": 344.0,
+              "y": 30.0,
+              "z": 0.0
+            }
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_at_home",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 0.0,
+            "drone_id": "f0fe5adc",
+            "home_position": {
+              "x": 344.0,
+              "y": 30.0,
+              "z": 0.0
+            },
+            "tolerance": 3.0
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "18a9c31d",
+      "task_name": "Complete Flight Cycle Verification 2",
+      "status": "passed",
+      "timestamp": "2026-01-28T16:11:09.056676",
+      "statistics": {
+        "total_checks_apis": 3,
+        "passed_checks_apis": 3,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 3
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_taken_off",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "min_altitude": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "cf84ae19",
+            "takeoff_count": 1,
+            "last_takeoff_time": 1769587017.3235953,
+            "max_altitude_reached": 12.0,
+            "min_altitude_threshold": 5.0
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_landed",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "max_altitude": 1.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "cf84ae19",
+            "min_count": 1,
+            "last_landing_time": 1769587850.5217478,
+            "last_landing_position": {
+              "x": 746.0,
+              "y": 296.0,
+              "z": 0.0
+            }
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_at_home",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 0.0,
+            "drone_id": "cf84ae19",
+            "home_position": {
+              "x": 746.0,
+              "y": 296.0,
+              "z": 0.0
+            },
+            "tolerance": 3.0
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "13e03951",
+      "task_name": "Complete Flight Cycle Verification 3",
+      "status": "passed",
+      "timestamp": "2026-01-28T16:14:14.761639",
+      "statistics": {
+        "total_checks_apis": 3,
+        "passed_checks_apis": 3,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 3
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_taken_off",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "min_altitude": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 2,
+            "drone_id": "f0fe5adc",
+            "takeoff_count": 2,
+            "last_takeoff_time": 1769587916.0336623,
+            "max_altitude_reached": 17.0,
+            "min_altitude_threshold": 5.0
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_landed",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "max_altitude": 1.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 2,
+            "drone_id": "f0fe5adc",
+            "min_count": 1,
+            "last_landing_time": 1769588028.775672,
+            "last_landing_position": {
+              "x": 344.0,
+              "y": 30.0,
+              "z": 0.0
+            }
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_at_home",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 0.0,
+            "drone_id": "f0fe5adc",
+            "home_position": {
+              "x": 344.0,
+              "y": 30.0,
+              "z": 0.0
+            },
+            "tolerance": 3.0
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "c1e302db",
+      "task_name": "Set New Home Position 1",
+      "status": "passed",
+      "timestamp": "2026-01-28T16:17:31.197550",
+      "statistics": {
+        "total_checks_apis": 2,
+        "passed_checks_apis": 2,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 2
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_on_ground",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "tolerance": 0.5
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 0.0,
+            "drone_id": "04d6cfe7",
+            "status": "idle",
+            "tolerance": 0.5
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_at_home",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "tolerance": 2.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 0.0,
+            "drone_id": "04d6cfe7",
+            "home_position": {
+              "x": 397.1092710177883,
+              "y": 319.0230282043935,
+              "z": 0.0
+            },
+            "tolerance": 2.0
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "acf1c2e9",
+      "task_name": "Set New Home Position 2",
+      "status": "passed",
+      "timestamp": "2026-01-28T16:22:33.021807",
+      "statistics": {
+        "total_checks_apis": 2,
+        "passed_checks_apis": 2,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 2
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_on_ground",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "tolerance": 0.5
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 0.0,
+            "drone_id": "cf84ae19",
+            "status": "idle",
+            "tolerance": 0.5
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_at_home",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "tolerance": 2.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 0.0,
+            "drone_id": "cf84ae19",
+            "home_position": {
+              "x": 166.93195120506522,
+              "y": 177.08838819601053,
+              "z": 0.0
+            },
+            "tolerance": 2.0
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "275515f8",
+      "task_name": "Set New Home Position 3",
+      "status": "passed",
+      "timestamp": "2026-01-28T16:24:35.118398",
+      "statistics": {
+        "total_checks_apis": 2,
+        "passed_checks_apis": 2,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 2
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_on_ground",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "tolerance": 0.5
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 0.0,
+            "drone_id": "f0fe5adc",
+            "status": "idle",
+            "tolerance": 0.5
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_at_home",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "tolerance": 2.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 0.0,
+            "drone_id": "f0fe5adc",
+            "home_position": {
+              "x": 344.0,
+              "y": 30.0,
+              "z": 0.0
+            },
+            "tolerance": 2.0
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "908c26f0",
+      "task_name": "Simple Rotation Test 1",
+      "status": "passed",
+      "timestamp": "2026-01-28T16:26:28.397881",
+      "statistics": {
+        "total_checks_apis": 2,
+        "passed_checks_apis": 2,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 2
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_heading",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "expected_heading": 94.0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 94.0,
+            "drone_id": "04d6cfe7",
+            "expected_heading": 94.0,
+            "heading_delta": 0.0,
+            "tolerance": 5.0
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_altitude",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "expected_altitude": 11.0,
+            "tolerance": 2.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 11.0,
+            "drone_id": "04d6cfe7",
+            "expected_altitude": 11.0,
+            "difference": 0.0,
+            "tolerance": 2.0
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "bbd0ec9d",
+      "task_name": "Simple Rotation Test 2",
+      "status": "passed",
+      "timestamp": "2026-01-28T16:28:25.451201",
+      "statistics": {
+        "total_checks_apis": 2,
+        "passed_checks_apis": 2,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 2
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_heading",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "expected_heading": 259.0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 259.0,
+            "drone_id": "cf84ae19",
+            "expected_heading": 259.0,
+            "heading_delta": 0.0,
+            "tolerance": 5.0
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_altitude",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "expected_altitude": 12.0,
+            "tolerance": 2.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 12.0,
+            "drone_id": "cf84ae19",
+            "expected_altitude": 12.0,
+            "difference": 0.0,
+            "tolerance": 2.0
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "5cf1430e",
+      "task_name": "Simple Rotation Test 3",
+      "status": "passed",
+      "timestamp": "2026-01-28T16:29:51.576677",
+      "statistics": {
+        "total_checks_apis": 2,
+        "passed_checks_apis": 2,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 2
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_heading",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "expected_heading": 215.0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 215.0,
+            "drone_id": "04d6cfe7",
+            "expected_heading": 215.0,
+            "heading_delta": 0.0,
+            "tolerance": 5.0
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_altitude",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "expected_altitude": 11.0,
+            "tolerance": 2.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 11.0,
+            "drone_id": "04d6cfe7",
+            "expected_altitude": 11.0,
+            "difference": 0.0,
+            "tolerance": 2.0
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "6e632287",
+      "task_name": "Quick Checkpoint Visit 1",
+      "status": "passed",
+      "timestamp": "2026-01-28T16:34:44.718390",
+      "statistics": {
+        "total_checks_apis": 1,
+        "passed_checks_apis": 1,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_visited_position",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "x": 429.0,
+            "y": 596.0,
+            "z": 13.0,
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "04d6cfe7",
+            "target_position": {
+              "x": 429.0,
+              "y": 596.0,
+              "z": 13.0
+            },
+            "tolerance": 3.0,
+            "closest_distance": 0.24,
+            "first_visit_time": 1769589258.6423013,
+            "last_visit_time": 1769589258.6423013
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "5c9ebad6",
+      "task_name": "Quick Checkpoint Visit 2",
+      "status": "passed",
+      "timestamp": "2026-01-28T16:55:03.700965",
+      "statistics": {
+        "total_checks_apis": 1,
+        "passed_checks_apis": 1,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_visited_position",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "x": 597.0,
+            "y": 498.0,
+            "z": 16.0,
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "f0fe5adc",
+            "target_position": {
+              "x": 597.0,
+              "y": 498.0,
+              "z": 16.0
+            },
+            "tolerance": 3.0,
+            "closest_distance": 0.65,
+            "first_visit_time": 1769590475.286942,
+            "last_visit_time": 1769590475.286942
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "9ed92239",
+      "task_name": "Quick Checkpoint Visit 3",
+      "status": "passed",
+      "timestamp": "2026-01-28T17:05:17.529918",
+      "statistics": {
+        "total_checks_apis": 1,
+        "passed_checks_apis": 1,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_visited_position",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "x": 516.0,
+            "y": 350.0,
+            "z": 18.0,
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "04d6cfe7",
+            "target_position": {
+              "x": 516.0,
+              "y": 350.0,
+              "z": 18.0
+            },
+            "tolerance": 3.0,
+            "closest_distance": 0.0,
+            "first_visit_time": 1769590827.6698284,
+            "last_visit_time": 1769590827.6698284
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "2b737e67",
+      "task_name": "Extended Hover Observation 1",
+      "status": "passed",
+      "timestamp": "2026-01-28T17:51:24.556863",
+      "statistics": {
+        "total_checks_apis": 2,
+        "passed_checks_apis": 2,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 2
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_hovered",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "min_duration": 16.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "04d6cfe7",
+            "min_duration": 16.0,
+            "min_count": 1,
+            "total_hover_duration": 16.0,
+            "average_duration": 16.0,
+            "last_hover_time": 1769591347.3157806
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_visited_position",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "x": 570.0,
+            "y": 423.0,
+            "z": 2.0,
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "04d6cfe7",
+            "target_position": {
+              "x": 570.0,
+              "y": 423.0,
+              "z": 2.0
+            },
+            "tolerance": 3.0,
+            "closest_distance": 0.01,
+            "first_visit_time": 1769591333.9599874,
+            "last_visit_time": 1769591333.9599874
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "43fc0a5d",
+      "task_name": "Extended Hover Observation 2",
+      "status": "passed",
+      "timestamp": "2026-01-28T18:04:15.354926",
+      "statistics": {
+        "total_checks_apis": 2,
+        "passed_checks_apis": 2,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 2
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_hovered",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "min_duration": 13.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "cf84ae19",
+            "min_duration": 13.0,
+            "min_count": 1,
+            "total_hover_duration": 13.0,
+            "average_duration": 13.0,
+            "last_hover_time": 1769594132.86273
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_visited_position",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "x": 646.0,
+            "y": 634.0,
+            "z": 58.0,
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "cf84ae19",
+            "target_position": {
+              "x": 646.0,
+              "y": 634.0,
+              "z": 58.0
+            },
+            "tolerance": 3.0,
+            "closest_distance": 0.1,
+            "first_visit_time": 1769594126.5165088,
+            "last_visit_time": 1769594126.5165088
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "c67c107c",
+      "task_name": "Extended Hover Observation 3",
+      "status": "passed",
+      "timestamp": "2026-01-28T18:07:41.065617",
+      "statistics": {
+        "total_checks_apis": 2,
+        "passed_checks_apis": 2,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 2
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_hovered",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "min_duration": 13.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 2,
+            "drone_id": "04d6cfe7",
+            "min_duration": 13.0,
+            "min_count": 1,
+            "total_hover_duration": 29.0,
+            "average_duration": 14.5,
+            "last_hover_time": 1769594845.4707143
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_visited_position",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "x": 414.0,
+            "y": 479.0,
+            "z": 82.0,
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "04d6cfe7",
+            "target_position": {
+              "x": 414.0,
+              "y": 479.0,
+              "z": 82.0
+            },
+            "tolerance": 3.0,
+            "closest_distance": 0.0,
+            "first_visit_time": 1769594839.7916253,
+            "last_visit_time": 1769594839.7916253
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "1a15bcfa",
+      "task_name": "Multiple Target Inspection 1",
+      "status": "failed",
+      "timestamp": "2026-01-28T18:20:14.062431",
+      "statistics": {
+        "total_checks_apis": 4,
+        "passed_checks_apis": 0,
+        "failed_checks_apis": 4,
+        "pass_rate": 0.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 4
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_is_reached_by_drone",
+          "parameters": {
+            "target_id": "c57ec7a4",
+            "drone_id": "cf84ae19"
+          },
+          "expect": true,
+          "actual": false,
+          "result": false,
+          "response": {
+            "result": false,
+            "value": 0,
+            "session_id": "ed64da9a",
+            "target_id": "c57ec7a4",
+            "drone_id": "cf84ae19"
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_in_photo_taken_by_drone",
+          "parameters": {
+            "target_id": "c57ec7a4",
+            "drone_id": "cf84ae19"
+          },
+          "expect": true,
+          "actual": false,
+          "result": false,
+          "response": {
+            "result": false,
+            "drone_id": "cf84ae19",
+            "target_id": "c57ec7a4",
+            "perceived_radius": 100.0,
+            "matching_photos": []
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_is_reached_by_drone",
+          "parameters": {
+            "target_id": "b309b48b",
+            "drone_id": "cf84ae19"
+          },
+          "expect": true,
+          "actual": false,
+          "result": false,
+          "response": {
+            "result": false,
+            "value": 0,
+            "session_id": "ed64da9a",
+            "target_id": "b309b48b",
+            "drone_id": "cf84ae19"
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_in_photo_taken_by_drone",
+          "parameters": {
+            "target_id": "b309b48b",
+            "drone_id": "cf84ae19"
+          },
+          "expect": true,
+          "actual": false,
+          "result": false,
+          "response": {
+            "result": false,
+            "drone_id": "cf84ae19",
+            "target_id": "b309b48b",
+            "perceived_radius": 100.0,
+            "matching_photos": []
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "a47eeabf",
+      "task_name": "Multiple Target Inspection 2",
+      "status": "passed",
+      "timestamp": "2026-01-28T18:50:48.903391",
+      "statistics": {
+        "total_checks_apis": 4,
+        "passed_checks_apis": 4,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 4
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_is_reached_by_drone",
+          "parameters": {
+            "target_id": "95c78f91",
+            "drone_id": "04d6cfe7"
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 5,
+            "session_id": "ed64da9a",
+            "target_id": "95c78f91",
+            "drone_id": "04d6cfe7"
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_in_photo_taken_by_drone",
+          "parameters": {
+            "target_id": "95c78f91",
+            "drone_id": "04d6cfe7"
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "drone_id": "04d6cfe7",
+            "target_id": "95c78f91",
+            "perceived_radius": 100.0,
+            "matching_photos": [
+              {
+                "photo_id": "4131fdfb",
+                "timestamp": 1769597205.859549,
+                "drone_position": {
+                  "x": 514.6829451303253,
+                  "y": 449.7841674122833,
+                  "z": 17.0
+                },
+                "distance": 8.121699672576955
+              }
+            ]
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_is_reached_by_drone",
+          "parameters": {
+            "target_id": "26478892",
+            "drone_id": "04d6cfe7"
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "session_id": "ed64da9a",
+            "target_id": "26478892",
+            "drone_id": "04d6cfe7"
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_in_photo_taken_by_drone",
+          "parameters": {
+            "target_id": "26478892",
+            "drone_id": "04d6cfe7"
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "drone_id": "04d6cfe7",
+            "target_id": "26478892",
+            "perceived_radius": 100.0,
+            "matching_photos": [
+              {
+                "photo_id": "3a1e9d63",
+                "timestamp": 1769597408.5010357,
+                "drone_position": {
+                  "x": 556.6224128906313,
+                  "y": 131.96198535391142,
+                  "z": 17.0
+                },
+                "distance": 7.03185427710017
+              }
+            ]
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "16a8ce6a",
+      "task_name": "Multiple Target Inspection 3",
+      "status": "failed",
+      "timestamp": "2026-01-28T19:11:58.543227",
+      "statistics": {
+        "total_checks_apis": 4,
+        "passed_checks_apis": 2,
+        "failed_checks_apis": 2,
+        "pass_rate": 0.5
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 4
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_is_reached_by_drone",
+          "parameters": {
+            "target_id": "95c78f91",
+            "drone_id": "f0fe5adc"
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 4,
+            "session_id": "ed64da9a",
+            "target_id": "95c78f91",
+            "drone_id": "f0fe5adc"
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_in_photo_taken_by_drone",
+          "parameters": {
+            "target_id": "95c78f91",
+            "drone_id": "f0fe5adc"
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "drone_id": "f0fe5adc",
+            "target_id": "95c78f91",
+            "perceived_radius": 100.0,
+            "matching_photos": [
+              {
+                "photo_id": "3851a361",
+                "timestamp": 1769597653.4386663,
+                "drone_position": {
+                  "x": 521.9008177152986,
+                  "y": 436.3772179935059,
+                  "z": 19.0
+                },
+                "distance": 7.45879961998833
+              },
+              {
+                "photo_id": "cb4f6881",
+                "timestamp": 1769598191.5552747,
+                "drone_position": {
+                  "x": 521.9008177152986,
+                  "y": 426.3772179935059,
+                  "z": 19.0
+                },
+                "distance": 16.373433723596897
+              }
+            ]
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_is_reached_by_drone",
+          "parameters": {
+            "target_id": "d4911186",
+            "drone_id": "f0fe5adc"
+          },
+          "expect": true,
+          "actual": false,
+          "result": false,
+          "response": {
+            "result": false,
+            "value": 0,
+            "session_id": "ed64da9a",
+            "target_id": "d4911186",
+            "drone_id": "f0fe5adc"
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_in_photo_taken_by_drone",
+          "parameters": {
+            "target_id": "d4911186",
+            "drone_id": "f0fe5adc"
+          },
+          "expect": true,
+          "actual": false,
+          "result": false,
+          "response": {
+            "result": false,
+            "drone_id": "f0fe5adc",
+            "target_id": "d4911186",
+            "perceived_radius": 100.0,
+            "matching_photos": []
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "7caa791c",
+      "task_name": "Fleet Coordinated Takeoff and Formation (3 Drones) 1",
+      "status": "passed",
+      "timestamp": "2026-01-28T19:16:36.703293",
+      "statistics": {
+        "total_checks_apis": 12,
+        "passed_checks_apis": 12,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 12
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_hovering",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "tolerance": 0.5
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": "hovering",
+            "drone_id": "cf84ae19",
+            "altitude": 19.0,
+            "tolerance": 0.5
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_hovering",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "tolerance": 0.5
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": "hovering",
+            "drone_id": "f0fe5adc",
+            "altitude": 19.0,
+            "tolerance": 0.5
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_hovering",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "tolerance": 0.5
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": "hovering",
+            "drone_id": "04d6cfe7",
+            "altitude": 19.0,
+            "tolerance": 0.5
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_visited_position",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "x": 502.0,
+            "y": 473.0,
+            "z": 19.0,
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "cf84ae19",
+            "target_position": {
+              "x": 502.0,
+              "y": 473.0,
+              "z": 19.0
+            },
+            "tolerance": 3.0,
+            "closest_distance": 0.08,
+            "first_visit_time": 1769598889.1292038,
+            "last_visit_time": 1769598889.1292038
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_visited_position",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "x": 824.0,
+            "y": 556.0,
+            "z": 19.0,
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "f0fe5adc",
+            "target_position": {
+              "x": 824.0,
+              "y": 556.0,
+              "z": 19.0
+            },
+            "tolerance": 3.0,
+            "closest_distance": 0.04,
+            "first_visit_time": 1769598871.1285586,
+            "last_visit_time": 1769598871.1285586
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_visited_position",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "x": 574.0,
+            "y": 716.0,
+            "z": 19.0,
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "04d6cfe7",
+            "target_position": {
+              "x": 574.0,
+              "y": 716.0,
+              "z": 19.0
+            },
+            "tolerance": 3.0,
+            "closest_distance": 0.04,
+            "first_visit_time": 1769598904.253,
+            "last_visit_time": 1769598904.253
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "min_distance": 97.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 737.7,
+            "drone_id": "cf84ae19",
+            "min_distance": 97.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 73,
+            "average_distance_per_move": 10.11
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "min_distance": 97.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1850.2,
+            "drone_id": "f0fe5adc",
+            "min_distance": 97.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 81,
+            "average_distance_per_move": 22.84
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "min_distance": 97.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1064.17,
+            "drone_id": "04d6cfe7",
+            "min_distance": 97.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 58,
+            "average_distance_per_move": 18.35
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "min_distance": 73.0,
+            "heading": 90,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1127.0,
+            "drone_id": "cf84ae19",
+            "min_distance": 73.0,
+            "heading": 90.0,
+            "tolerance": 5.0,
+            "movement_count": 73,
+            "average_distance_per_move": 15.44
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "min_distance": 73.0,
+            "heading": 90,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 950.38,
+            "drone_id": "f0fe5adc",
+            "min_distance": 73.0,
+            "heading": 90.0,
+            "tolerance": 5.0,
+            "movement_count": 81,
+            "average_distance_per_move": 11.73
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "min_distance": 73.0,
+            "heading": 90,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 669.3,
+            "drone_id": "04d6cfe7",
+            "min_distance": 73.0,
+            "heading": 90.0,
+            "tolerance": 5.0,
+            "movement_count": 58,
+            "average_distance_per_move": 11.54
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "68e41dd9",
+      "task_name": "Fleet Coordinated Takeoff and Formation (3 Drones) 2",
+      "status": "passed",
+      "timestamp": "2026-01-28T19:22:25.525988",
+      "statistics": {
+        "total_checks_apis": 12,
+        "passed_checks_apis": 12,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 12
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_hovering",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "tolerance": 0.5
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": "hovering",
+            "drone_id": "cf84ae19",
+            "altitude": 16.0,
+            "tolerance": 0.5
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_hovering",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "tolerance": 0.5
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": "hovering",
+            "drone_id": "f0fe5adc",
+            "altitude": 16.0,
+            "tolerance": 0.5
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_hovering",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "tolerance": 0.5
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": "hovering",
+            "drone_id": "04d6cfe7",
+            "altitude": 16.0,
+            "tolerance": 0.5
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_visited_position",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "x": 542.0,
+            "y": 514.0,
+            "z": 16.0,
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "cf84ae19",
+            "target_position": {
+              "x": 542.0,
+              "y": 514.0,
+              "z": 16.0
+            },
+            "tolerance": 3.0,
+            "closest_distance": 0.51,
+            "first_visit_time": 1769599135.4608388,
+            "last_visit_time": 1769599135.4608388
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_visited_position",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "x": 831.0,
+            "y": 560.0,
+            "z": 16.0,
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "f0fe5adc",
+            "target_position": {
+              "x": 831.0,
+              "y": 560.0,
+              "z": 16.0
+            },
+            "tolerance": 3.0,
+            "closest_distance": 0.75,
+            "first_visit_time": 1769599152.9701602,
+            "last_visit_time": 1769599152.9701602
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_visited_position",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "x": 647.0,
+            "y": 899.0,
+            "z": 16.0,
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "04d6cfe7",
+            "target_position": {
+              "x": 647.0,
+              "y": 899.0,
+              "z": 16.0
+            },
+            "tolerance": 3.0,
+            "closest_distance": 0.04,
+            "first_visit_time": 1769599166.3622952,
+            "last_visit_time": 1769599166.3622952
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "min_distance": 62.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 799.7,
+            "drone_id": "cf84ae19",
+            "min_distance": 62.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 77,
+            "average_distance_per_move": 10.39
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "min_distance": 62.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1912.2,
+            "drone_id": "f0fe5adc",
+            "min_distance": 62.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 85,
+            "average_distance_per_move": 22.5
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "min_distance": 62.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1212.17,
+            "drone_id": "04d6cfe7",
+            "min_distance": 62.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 62,
+            "average_distance_per_move": 19.55
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "min_distance": 84.0,
+            "heading": 90,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1211.0,
+            "drone_id": "cf84ae19",
+            "min_distance": 84.0,
+            "heading": 90.0,
+            "tolerance": 5.0,
+            "movement_count": 77,
+            "average_distance_per_move": 15.73
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "min_distance": 84.0,
+            "heading": 90,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1034.38,
+            "drone_id": "f0fe5adc",
+            "min_distance": 84.0,
+            "heading": 90.0,
+            "tolerance": 5.0,
+            "movement_count": 85,
+            "average_distance_per_move": 12.17
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "min_distance": 84.0,
+            "heading": 90,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 753.3,
+            "drone_id": "04d6cfe7",
+            "min_distance": 84.0,
+            "heading": 90.0,
+            "tolerance": 5.0,
+            "movement_count": 62,
+            "average_distance_per_move": 12.15
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "d8379835",
+      "task_name": "Fleet Coordinated Takeoff and Formation (3 Drones) 3",
+      "status": "passed",
+      "timestamp": "2026-01-28T19:27:40.576441",
+      "statistics": {
+        "total_checks_apis": 12,
+        "passed_checks_apis": 12,
+        "failed_checks_apis": 0,
+        "pass_rate": 1.0
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 12
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_hovering",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "tolerance": 0.5
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": "hovering",
+            "drone_id": "cf84ae19",
+            "altitude": 18.0,
+            "tolerance": 0.5
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_hovering",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "tolerance": 0.5
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": "hovering",
+            "drone_id": "04d6cfe7",
+            "altitude": 18.0,
+            "tolerance": 0.5
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_hovering",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "tolerance": 0.5
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": "hovering",
+            "drone_id": "f0fe5adc",
+            "altitude": 18.0,
+            "tolerance": 0.5
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_visited_position",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "x": 428.0,
+            "y": 614.0,
+            "z": 18.0,
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "cf84ae19",
+            "target_position": {
+              "x": 428.0,
+              "y": 614.0,
+              "z": 18.0
+            },
+            "tolerance": 3.0,
+            "closest_distance": 0.11,
+            "first_visit_time": 1769599510.0465727,
+            "last_visit_time": 1769599510.0465727
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_visited_position",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "x": 699.0,
+            "y": 489.0,
+            "z": 18.0,
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "04d6cfe7",
+            "target_position": {
+              "x": 699.0,
+              "y": 489.0,
+              "z": 18.0
+            },
+            "tolerance": 3.0,
+            "closest_distance": 0.24,
+            "first_visit_time": 1769599552.9406972,
+            "last_visit_time": 1769599552.9406972
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_visited_position",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "x": 424.0,
+            "y": 703.0,
+            "z": 18.0,
+            "tolerance": 3.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "drone_id": "f0fe5adc",
+            "target_position": {
+              "x": 424.0,
+              "y": 703.0,
+              "z": 18.0
+            },
+            "tolerance": 3.0,
+            "closest_distance": 0.34,
+            "first_visit_time": 1769599593.860418,
+            "last_visit_time": 1769599593.860418
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "min_distance": 76.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 875.7,
+            "drone_id": "cf84ae19",
+            "min_distance": 76.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 85,
+            "average_distance_per_move": 10.3
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "min_distance": 76.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1288.17,
+            "drone_id": "04d6cfe7",
+            "min_distance": 76.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 70,
+            "average_distance_per_move": 18.4
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "min_distance": 76.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1988.2,
+            "drone_id": "f0fe5adc",
+            "min_distance": 76.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 93,
+            "average_distance_per_move": 21.38
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "min_distance": 63.0,
+            "heading": 90,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1274.0,
+            "drone_id": "cf84ae19",
+            "min_distance": 63.0,
+            "heading": 90.0,
+            "tolerance": 5.0,
+            "movement_count": 85,
+            "average_distance_per_move": 14.99
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "min_distance": 63.0,
+            "heading": 90,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 816.3,
+            "drone_id": "04d6cfe7",
+            "min_distance": 63.0,
+            "heading": 90.0,
+            "tolerance": 5.0,
+            "movement_count": 70,
+            "average_distance_per_move": 11.66
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "min_distance": 63.0,
+            "heading": 90,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1097.38,
+            "drone_id": "f0fe5adc",
+            "min_distance": 63.0,
+            "heading": 90.0,
+            "tolerance": 5.0,
+            "movement_count": 93,
+            "average_distance_per_move": 11.8
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "8554aa95",
+      "task_name": "Fleet Target Sweep (3 Drones) 1",
+      "status": "failed",
+      "timestamp": "2026-01-28T19:32:10.698690",
+      "statistics": {
+        "total_checks_apis": 12,
+        "passed_checks_apis": 10,
+        "failed_checks_apis": 2,
+        "pass_rate": 0.8333
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 12
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_is_reached_by_drone",
+          "parameters": {
+            "target_id": "26478892",
+            "drone_id": "f0fe5adc"
+          },
+          "expect": true,
+          "actual": false,
+          "result": false,
+          "response": {
+            "result": false,
+            "value": 0,
+            "session_id": "ed64da9a",
+            "target_id": "26478892",
+            "drone_id": "f0fe5adc"
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_is_reached_by_drone",
+          "parameters": {
+            "target_id": "b309b48b",
+            "drone_id": "04d6cfe7"
+          },
+          "expect": true,
+          "actual": false,
+          "result": false,
+          "response": {
+            "result": false,
+            "value": 0,
+            "session_id": "ed64da9a",
+            "target_id": "b309b48b",
+            "drone_id": "04d6cfe7"
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_is_reached_by_drone",
+          "parameters": {
+            "target_id": "95c78f91",
+            "drone_id": "cf84ae19"
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 7,
+            "session_id": "ed64da9a",
+            "target_id": "95c78f91",
+            "drone_id": "cf84ae19"
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "min_distance": 46.0,
+            "heading": 270,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 596.0,
+            "drone_id": "f0fe5adc",
+            "min_distance": 46.0,
+            "heading": 270.0,
+            "tolerance": 5.0,
+            "movement_count": 98,
+            "average_distance_per_move": 6.08
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "min_distance": 46.0,
+            "heading": 270,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 366.95,
+            "drone_id": "04d6cfe7",
+            "min_distance": 46.0,
+            "heading": 270.0,
+            "tolerance": 5.0,
+            "movement_count": 75,
+            "average_distance_per_move": 4.89
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "min_distance": 46.0,
+            "heading": 270,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 996.0,
+            "drone_id": "cf84ae19",
+            "min_distance": 46.0,
+            "heading": 270.0,
+            "tolerance": 5.0,
+            "movement_count": 90,
+            "average_distance_per_move": 11.07
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "min_distance": 82.0,
+            "heading": 180,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1401.7,
+            "drone_id": "f0fe5adc",
+            "min_distance": 82.0,
+            "heading": 180.0,
+            "tolerance": 5.0,
+            "movement_count": 98,
+            "average_distance_per_move": 14.3
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "min_distance": 82.0,
+            "heading": 180,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1482.84,
+            "drone_id": "04d6cfe7",
+            "min_distance": 82.0,
+            "heading": 180.0,
+            "tolerance": 5.0,
+            "movement_count": 75,
+            "average_distance_per_move": 19.77
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "min_distance": 82.0,
+            "heading": 180,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 432.0,
+            "drone_id": "cf84ae19",
+            "min_distance": 82.0,
+            "heading": 180.0,
+            "tolerance": 5.0,
+            "movement_count": 90,
+            "average_distance_per_move": 4.8
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "min_distance": 90.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 2078.2,
+            "drone_id": "f0fe5adc",
+            "min_distance": 90.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 98,
+            "average_distance_per_move": 21.21
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "min_distance": 90.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1378.17,
+            "drone_id": "04d6cfe7",
+            "min_distance": 90.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 75,
+            "average_distance_per_move": 18.38
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "min_distance": 90.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 965.7,
+            "drone_id": "cf84ae19",
+            "min_distance": 90.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 90,
+            "average_distance_per_move": 10.73
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "3203b838",
+      "task_name": "Fleet Target Sweep (3 Drones) 2",
+      "status": "failed",
+      "timestamp": "2026-01-28T19:42:54.130641",
+      "statistics": {
+        "total_checks_apis": 12,
+        "passed_checks_apis": 9,
+        "failed_checks_apis": 3,
+        "pass_rate": 0.75
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 12
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_is_reached_by_drone",
+          "parameters": {
+            "target_id": "b309b48b",
+            "drone_id": "04d6cfe7"
+          },
+          "expect": true,
+          "actual": false,
+          "result": false,
+          "response": {
+            "result": false,
+            "value": 0,
+            "session_id": "ed64da9a",
+            "target_id": "b309b48b",
+            "drone_id": "04d6cfe7"
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_is_reached_by_drone",
+          "parameters": {
+            "target_id": "c57ec7a4",
+            "drone_id": "cf84ae19"
+          },
+          "expect": true,
+          "actual": false,
+          "result": false,
+          "response": {
+            "result": false,
+            "value": 0,
+            "session_id": "ed64da9a",
+            "target_id": "c57ec7a4",
+            "drone_id": "cf84ae19"
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_is_reached_by_drone",
+          "parameters": {
+            "target_id": "d4911186",
+            "drone_id": "f0fe5adc"
+          },
+          "expect": true,
+          "actual": false,
+          "result": false,
+          "response": {
+            "result": false,
+            "value": 0,
+            "session_id": "ed64da9a",
+            "target_id": "d4911186",
+            "drone_id": "f0fe5adc"
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "min_distance": 53.0,
+            "heading": 270,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 669.95,
+            "drone_id": "04d6cfe7",
+            "min_distance": 53.0,
+            "heading": 270.0,
+            "tolerance": 5.0,
+            "movement_count": 82,
+            "average_distance_per_move": 8.17
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "min_distance": 53.0,
+            "heading": 270,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1049.0,
+            "drone_id": "cf84ae19",
+            "min_distance": 53.0,
+            "heading": 270.0,
+            "tolerance": 5.0,
+            "movement_count": 94,
+            "average_distance_per_move": 11.16
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "min_distance": 53.0,
+            "heading": 270,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 649.0,
+            "drone_id": "f0fe5adc",
+            "min_distance": 53.0,
+            "heading": 270.0,
+            "tolerance": 5.0,
+            "movement_count": 103,
+            "average_distance_per_move": 6.3
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "min_distance": 74.0,
+            "heading": 180,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1556.84,
+            "drone_id": "04d6cfe7",
+            "min_distance": 74.0,
+            "heading": 180.0,
+            "tolerance": 5.0,
+            "movement_count": 82,
+            "average_distance_per_move": 18.99
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "min_distance": 74.0,
+            "heading": 180,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 606.0,
+            "drone_id": "cf84ae19",
+            "min_distance": 74.0,
+            "heading": 180.0,
+            "tolerance": 5.0,
+            "movement_count": 94,
+            "average_distance_per_move": 6.45
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "min_distance": 74.0,
+            "heading": 180,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1475.7,
+            "drone_id": "f0fe5adc",
+            "min_distance": 74.0,
+            "heading": 180.0,
+            "tolerance": 5.0,
+            "movement_count": 103,
+            "average_distance_per_move": 14.33
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "min_distance": 65.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1443.17,
+            "drone_id": "04d6cfe7",
+            "min_distance": 65.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 82,
+            "average_distance_per_move": 17.6
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "min_distance": 65.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 965.7,
+            "drone_id": "cf84ae19",
+            "min_distance": 65.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 94,
+            "average_distance_per_move": 10.27
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "min_distance": 65.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 2143.2,
+            "drone_id": "f0fe5adc",
+            "min_distance": 65.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 103,
+            "average_distance_per_move": 20.81
+          },
+          "depth": 1
+        }
+      ]
+    },
+    {
+      "task_id": "c2fb3a6f",
+      "task_name": "Fleet Target Sweep (3 Drones) 3",
+      "status": "failed",
+      "timestamp": "2026-01-28T20:01:13.029505",
+      "statistics": {
+        "total_checks_apis": 12,
+        "passed_checks_apis": 11,
+        "failed_checks_apis": 1,
+        "pass_rate": 0.9167
+      },
+      "details": [
+        {
+          "type": "group",
+          "logic": "AND",
+          "depth": 0,
+          "count": 12
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_is_reached_by_drone",
+          "parameters": {
+            "target_id": "26478892",
+            "drone_id": "04d6cfe7"
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 3,
+            "session_id": "ed64da9a",
+            "target_id": "26478892",
+            "drone_id": "04d6cfe7"
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_is_reached_by_drone",
+          "parameters": {
+            "target_id": "3b0b23f4",
+            "drone_id": "f0fe5adc"
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1,
+            "session_id": "ed64da9a",
+            "target_id": "3b0b23f4",
+            "drone_id": "f0fe5adc"
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/target_is_reached_by_drone",
+          "parameters": {
+            "target_id": "c57ec7a4",
+            "drone_id": "cf84ae19"
+          },
+          "expect": true,
+          "actual": false,
+          "result": false,
+          "response": {
+            "result": false,
+            "value": 0,
+            "session_id": "ed64da9a",
+            "target_id": "c57ec7a4",
+            "drone_id": "cf84ae19"
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "min_distance": 74.0,
+            "heading": 270,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 743.95,
+            "drone_id": "04d6cfe7",
+            "min_distance": 74.0,
+            "heading": 270.0,
+            "tolerance": 5.0,
+            "movement_count": 92,
+            "average_distance_per_move": 8.09
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "min_distance": 74.0,
+            "heading": 270,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 823.0,
+            "drone_id": "f0fe5adc",
+            "min_distance": 74.0,
+            "heading": 270.0,
+            "tolerance": 5.0,
+            "movement_count": 108,
+            "average_distance_per_move": 7.62
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "min_distance": 74.0,
+            "heading": 270,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1049.0,
+            "drone_id": "cf84ae19",
+            "min_distance": 74.0,
+            "heading": 270.0,
+            "tolerance": 5.0,
+            "movement_count": 97,
+            "average_distance_per_move": 10.81
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "min_distance": 79.0,
+            "heading": 180,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1556.84,
+            "drone_id": "04d6cfe7",
+            "min_distance": 79.0,
+            "heading": 180.0,
+            "tolerance": 5.0,
+            "movement_count": 92,
+            "average_distance_per_move": 16.92
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "min_distance": 79.0,
+            "heading": 180,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1575.7,
+            "drone_id": "f0fe5adc",
+            "min_distance": 79.0,
+            "heading": 180.0,
+            "tolerance": 5.0,
+            "movement_count": 108,
+            "average_distance_per_move": 14.59
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "min_distance": 79.0,
+            "heading": 180,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 656.0,
+            "drone_id": "cf84ae19",
+            "min_distance": 79.0,
+            "heading": 180.0,
+            "tolerance": 5.0,
+            "movement_count": 97,
+            "average_distance_per_move": 6.76
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "04d6cfe7",
+            "min_distance": 74.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 1493.17,
+            "drone_id": "04d6cfe7",
+            "min_distance": 74.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 92,
+            "average_distance_per_move": 16.23
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "f0fe5adc",
+            "min_distance": 74.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 2143.2,
+            "drone_id": "f0fe5adc",
+            "min_distance": 74.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 108,
+            "average_distance_per_move": 19.84
+          },
+          "depth": 1
+        },
+        {
+          "type": "leaf",
+          "endpoint": "/check/drone_has_moved_directed_distance",
+          "parameters": {
+            "drone_id": "cf84ae19",
+            "min_distance": 74.0,
+            "heading": 0,
+            "tolerance": 5.0
+          },
+          "expect": true,
+          "actual": true,
+          "result": true,
+          "response": {
+            "result": true,
+            "value": 965.7,
+            "drone_id": "cf84ae19",
+            "min_distance": 74.0,
+            "heading": 0.0,
+            "tolerance": 5.0,
+            "movement_count": 97,
+            "average_distance_per_move": 9.96
+          },
+          "depth": 1
+        }
+      ]
+    }
+  ]
+}
